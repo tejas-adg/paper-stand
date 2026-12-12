@@ -38,7 +38,7 @@ The video experience is the first interaction we’re locking in. The next job i
 
 The standalone Windows roadmap and the planned Chop’s Shop OS v2 edition share an idea of what the browser should feel like. The Windows implementation won’t run on Linux unchanged. The Linux edition needs its own frontend and media adapters.
 
-## The stand today
+## The stand at v0.0.2
 
 **Home shelf.** Four cover files and all four folder states in the sample collection.
 

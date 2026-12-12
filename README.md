@@ -1,6 +1,6 @@
 # Paper Stand
 
-A little bookstore for the files you keep.
+A little bookstore for the files you keep. **Current prototype: v0.0.2.**
 
 Paper Stand is a Windows file-browser and media-preview prototype inspired by the tactile feel of iOS Newsstand. Files wear covers you can recognize, folders show whether they’re open or empty, and a video comes into focus before it starts. The public project is **Paper Stand**; the current Windows executable and window are labeled **Paperstand**.
 
