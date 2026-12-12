@@ -1,0 +1,11 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.lnk
+*.exe
+*.dll
+*.pdb
+demo-shelf.json
+Tools/
