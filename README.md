@@ -1,5 +1,7 @@
 ![Paper Stand: A plum-and-gold bookshelf with file covers, a video preview, and a waving paper helper.](docs/art/readme-banner.png)
 
+*Meet Folio, Paper Stand's little folded-page companion. They keep watch over the shelf and wave hello from beside the video player.*
+
 # Paper Stand
 
 A little bookstore for the files you keep. **Current prototype: v0.0.2.**
